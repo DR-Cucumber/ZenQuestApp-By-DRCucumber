@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:padding="@dimen/_16cdp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/background_top_radius_16cdp"
+    android:backgroundTint="@color/white">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <ImageView
+            android:id="@+id/profile"
+            app:layout_constraintTop_toTopOf="parent"
+            android:layout_width="@dimen/_60cdp"
+            android:layout_height="@dimen/_60cdp"
+            android:src="@drawable/profile_icon"
+            app:layout_constraintLeft_toLeftOf="parent"
+            android:tint="@color/black_primary"/>
+
+        <LinearLayout
+            android:id="@+id/point_lay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toTopOf="@id/profile"
+            app:layout_constraintBottom_toBottomOf="@id/profile"
+            android:background="@drawable/background_radius_8cdp"
+            android:backgroundTint="@color/black_primary"
+            android:padding="@dimen/_8cdp"
+            android:layout_marginRight="@dimen/_8cdp"
+            android:layout_marginBottom="@dimen/_4cdp"
+            android:gravity="center"
+            app:layout_constraintRight_toRightOf="parent"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="@dimen/_20cdp"
+                android:layout_height="@dimen/_20cdp"
+                android:src="@drawable/point_icon"
+                android:scaleType="fitXY"/>
+            <TextView
+                android:id="@+id/points_txt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="@dimen/_14cdp"
+                android:layout_gravity="center"
+                android:textColor="@color/green_primary"
+                android:fontFamily="@font/zenquest_font_bold"
+                android:layout_marginLeft="@dimen/_8cdp"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/user_lay"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toTopOf="@id/profile"
+            app:layout_constraintBottom_toBottomOf="@id/profile"
+            app:layout_constraintLeft_toRightOf="@id/profile"
+            app:layout_constraintRight_toLeftOf="@id/point_lay"
+            android:layout_marginRight="@dimen/_8cdp"
+            android:layout_marginLeft="@dimen/_8cdp"
+            android:orientation="vertical">
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/_2cdp"
+                android:orientation="horizontal">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/zenquest_font_full_bold"
+                    android:textColor="@color/black_primary"
+                    android:textSize="@dimen/_14cdp"
+                    android:text="Discord: "/>
+                <TextView
+                    android:id="@+id/dc_menu"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/zenquest_font_full_bold"
+                    android:textColor="@color/black_primary"
+                    android:textSize="@dimen/_14cdp"
+                    tools:text="dr_cucumber_x"/>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_2cdp"
+                android:orientation="horizontal">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/zenquest_font_full_bold"
+                    android:textColor="@color/black_primary"
+                    android:textSize="@dimen/_14cdp"
+                    android:text="X: "/>
+                <TextView
+                    android:id="@+id/x_menu"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/zenquest_font_full_bold"
+                    android:textColor="@color/black_primary"
+                    android:textSize="@dimen/_14cdp"
+                    tools:text="mahditakerlt"/>
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/wallet_menu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/user_lay"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            android:layout_marginTop="@dimen/_16cdp"
+            android:text=""
+            android:fontFamily="@font/zenquest_font_full_bold"
+            android:singleLine="true"
+            android:maxEms="5"
+            android:textColor="@color/black_primary"
+            android:ellipsize="middle"
+            android:textSize="@dimen/_15cdp"/>
+
+        <LinearLayout
+            android:id="@+id/logout"
+            app:layout_constraintTop_toBottomOf="@id/wallet_menu"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            android:layout_marginTop="@dimen/_24cdp"
+            android:layout_width="wrap_content"
+            android:gravity="center"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Logout"
+                android:textColor="#FF0000"
+                android:fontFamily="@font/zenquest_font_full_bold"
+                android:textSize="@dimen/_16cdp"/>
+            <ImageView
+                android:layout_width="@dimen/_30cdp"
+                android:layout_height="@dimen/_30cdp"
+                android:src="@drawable/icon_logout"
+                android:tint="#FF0000"/>
+        </LinearLayout>
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/logout"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            android:layout_marginTop="@dimen/_16cdp"
+            android:text="This App was created by dr_cucumber_x"
+            android:fontFamily="@font/zenquest_font_bold"
+            android:textColor="@color/black_primary"
+            android:textSize="@dimen/_12cdp"/>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

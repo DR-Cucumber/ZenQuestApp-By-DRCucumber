@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:paddingTop="@dimen/_24cdp"
+    android:layout_height="match_parent"
+    android:background="@color/frame_bg"
+    tools:context=".MainActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/_8cdp"
+        android:background="@color/frame_bg"
+        app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout
+            android:id="@+id/point_lay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:background="@drawable/background_radius_8cdp"
+            android:backgroundTint="@color/black_primary"
+            android:padding="@dimen/_8cdp"
+            android:layout_marginRight="@dimen/_8cdp"
+            android:layout_marginBottom="@dimen/_4cdp"
+            android:gravity="center"
+            app:layout_constraintRight_toRightOf="parent"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="@dimen/_20cdp"
+                android:layout_height="@dimen/_20cdp"
+                android:src="@drawable/point_icon"
+                android:scaleType="fitXY"/>
+            <TextView
+                android:id="@+id/points"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="@dimen/_14cdp"
+                android:layout_gravity="center"
+                android:textColor="@color/green_primary"
+                android:fontFamily="@font/zenquest_font_bold"
+                android:layout_marginLeft="@dimen/_8cdp"/>
+
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/menu"
+            android:layout_width="@dimen/_30cdp"
+            android:layout_height="@dimen/_30cdp"
+            app:layout_constraintTop_toTopOf="parent"
+            android:scaleType="fitXY"
+            android:layout_marginLeft="@dimen/_4cdp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            android:src="@drawable/icon_menu"
+            android:tint="@color/black_primary"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="@dimen/_150cdp"
+        android:layout_height="@dimen/_75cdp"
+        android:src="@drawable/zenquest"
+        app:layout_constraintTop_toBottomOf="@id/header"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"/>
+
+    <LinearLayout
+        android:id="@+id/tasks_lay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/background_radius_8cdp"
+        android:backgroundTint="@color/white"
+        android:gravity="center"
+        android:padding="@dimen/_8cdp"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/logo"
+        android:layout_margin="@dimen/_16cdp">
+        <LinearLayout
+            android:id="@+id/onchain_tasks"
+            android:layout_width="match_parent"
+            android:layout_weight="1"
+            android:paddingVertical="@dimen/_8cdp"
+            android:background="@drawable/background_radius_8cdp"
+            android:backgroundTint="@color/white"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:layout_width="@dimen/_30cdp"
+                android:layout_height="@dimen/_30cdp"
+                android:src="@drawable/blockchain_icon"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginLeft="@dimen/_4cdp"
+                android:fontFamily="@font/zenquest_font_bold"
+                android:textSize="@dimen/_12cdp"
+                android:textColor="@color/black_primary"
+                android:text="On-Chain\nTasks"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/dc_tasks"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:paddingVertical="@dimen/_8cdp"
+            android:background="@drawable/background_radius_8cdp"
+            android:backgroundTint="@color/white"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:layout_width="@dimen/_30cdp"
+                android:layout_height="@dimen/_30cdp"
+                android:src="@drawable/dc_icon"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginLeft="@dimen/_4cdp"
+                android:fontFamily="@font/zenquest_font_bold"
+                android:textSize="@dimen/_12cdp"
+                android:textColor="@color/black_primary"
+                android:text="Discord\nTasks"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/x_tasks"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:background="@drawable/background_radius_8cdp"
+            android:backgroundTint="@color/green_primary"
+            android:gravity="center"
+            android:paddingVertical="@dimen/_8cdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:layout_width="@dimen/_30cdp"
+                android:layout_height="@dimen/_30cdp"
+                android:src="@drawable/x_icon"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginLeft="@dimen/_4cdp"
+                android:fontFamily="@font/zenquest_font_bold"
+                android:textSize="@dimen/_12cdp"
+                android:textColor="@color/black_primary"
+                android:text="X\nTasks"/>
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/_16cdp"
+        app:layout_constraintTop_toBottomOf="@id/tasks_lay"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/x_recycler"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="@dimen/_300cdp"
+                android:visibility="visible"
+                app:layout_constraintTop_toTopOf="parent"
+                android:layout_marginTop="@dimen/_8cdp"
+                android:nestedScrollingEnabled="false"
+                android:touchscreenBlocksFocus="true"/>
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/dc_recycler"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="@dimen/_300cdp"
+                android:visibility="gone"
+                app:layout_constraintTop_toTopOf="parent"
+                android:layout_marginTop="@dimen/_8cdp"
+                android:nestedScrollingEnabled="false"
+                android:touchscreenBlocksFocus="true"/>
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/onchain_recycler"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="@dimen/_300cdp"
+                android:visibility="gone"
+                app:layout_constraintTop_toTopOf="parent"
+                android:layout_marginTop="@dimen/_8cdp"
+                android:nestedScrollingEnabled="false"
+                android:touchscreenBlocksFocus="true"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".Splash">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintTop_toTopOf="parent"
+        android:gravity="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent">
+
+        <ImageView
+            android:layout_width="@dimen/_150cdp"
+            android:layout_height="@dimen/_75cdp"
+            android:src="@drawable/zenquest"
+            android:layout_gravity="center"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ZenQuest App\nBy DR-Cucumber"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/_16cdp"
+            android:fontFamily="@font/zenquest_font_bold"
+            android:textColor="@color/black_primary"
+            android:lineSpacingExtra="@dimen/_8cdp"
+            android:textSize="@dimen/_14cdp"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Loading..."
+        app:layout_constraintBottom_toTopOf="@id/progress"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        android:layout_marginBottom="@dimen/_8cdp"
+        android:textSize="@dimen/_16cdp"
+        android:fontFamily="@font/zenquest_font_full_bold"
+        android:textColor="@color/green_primary"/>
+
+
+    <ProgressBar
+        android:id="@+id/progress"
+        android:layout_width="@dimen/_35cdp"
+        android:layout_height="@dimen/_35cdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        android:layout_marginBottom="@dimen/_16cdp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

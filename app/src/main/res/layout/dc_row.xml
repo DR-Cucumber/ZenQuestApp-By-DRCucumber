@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_16cdp"
+        android:layout_marginVertical="@dimen/_12cdp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        android:backgroundTint="@color/white"
+        app:cardCornerRadius="@dimen/_16cdp"
+        android:elevation="@dimen/_16cdp"
+        app:cardElevation="@dimen/_8cdp"
+        android:outlineSpotShadowColor="@color/black_primary"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="0.0px"
+        android:clipToPadding="false"
+        android:clipChildren="false"
+        app:layout_constraintLeft_toLeftOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical">
+            <TextView
+                android:id="@+id/dc_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/_8cdp"
+                android:layout_marginTop="@dimen/_16cdp"
+                tools:text="Get role &quot;Acolyte&quot; in Discord"
+                android:gravity="center"
+                android:layout_gravity="center"
+                android:textSize="@dimen/_18cdp"
+                android:textColor="@color/black_primary"
+                android:fontFamily="@font/zenquest_font_full_bold"/>
+
+            <TextView
+                android:id="@+id/desc_dc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_16cdp"
+                android:layout_marginHorizontal="@dimen/_16cdp"
+                tools:text="Earn XP level 1 by chatting in the server and get role"
+                android:gravity="left"
+                android:textColor="@color/black_primary"
+                android:textSize="@dimen/_12cdp"
+                android:fontFamily="@font/zenquest_font_bold"/>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_margin="@dimen/_12cdp"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:id="@+id/dc_checking"
+                    android:layout_width="wrap_content"
+                    android:layout_marginTop="@dimen/_4cdp"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/background_radius_16cdp"
+                    android:backgroundTint="#D9111111"
+                    app:layout_constraintTop_toTopOf="parent"
+                    android:gravity="center"
+                    android:visibility="gone"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:padding="@dimen/_10cdp"
+                    app:layout_constraintRight_toRightOf="parent"
+
+                    android:orientation="horizontal">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Checking"
+                        android:textColor="#D9BBF146"
+                        android:textSize="@dimen/_16cdp"
+                        android:fontFamily="@font/zenquest_font_full_bold"/>
+                    <ProgressBar
+                        android:layout_width="@dimen/_24cdp"
+                        android:layout_height="@dimen/_24cdp"
+                        android:layout_marginLeft="@dimen/_4cdp"
+                        android:enabled="true"
+                        android:indeterminate="true"
+                        android:indeterminateDrawable="@drawable/progress_bar_rotate"
+                        android:indeterminateDuration="1500"
+                        android:visibility="visible"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/dc_completed"
+                    android:layout_width="wrap_content"
+                    android:layout_marginTop="@dimen/_4cdp"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/background_radius_16cdp"
+                    android:backgroundTint="#D9111111"
+                    app:layout_constraintTop_toTopOf="parent"
+                    android:gravity="center"
+                    android:visibility="gone"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:padding="@dimen/_10cdp"
+                    app:layout_constraintRight_toRightOf="parent"
+
+                    android:orientation="horizontal">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Completed"
+                        android:textColor="#D9BBF146"
+                        android:textSize="@dimen/_16cdp"
+                        android:fontFamily="@font/zenquest_font_full_bold"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/dc_check"
+                    android:layout_width="wrap_content"
+                    android:layout_marginTop="@dimen/_4cdp"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/background_radius_16cdp"
+                    android:backgroundTint="@color/black_primary"
+                    app:layout_constraintTop_toTopOf="parent"
+                    android:gravity="center"
+                    android:visibility="visible"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:padding="@dimen/_10cdp"
+                    app:layout_constraintRight_toRightOf="parent"
+                    android:orientation="horizontal">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Check"
+                        android:paddingHorizontal="@dimen/_8cdp"
+                        android:textColor="@color/green_primary"
+                        android:textSize="@dimen/_16cdp"
+                        android:fontFamily="@font/zenquest_font_full_bold"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    android:orientation="horizontal">
+                    <ImageView
+                        android:layout_width="@dimen/_25cdp"
+                        android:layout_height="@dimen/_25cdp"
+                        android:src="@drawable/point_icon"/>
+                    <TextView
+                        android:id="@+id/dc_point"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="100"
+                        android:textColor="@color/black_primary"
+                        android:fontFamily="@font/zenquest_font_full_bold"
+                        android:textSize="@dimen/_16cdp"
+                        android:layout_marginLeft="@dimen/_4cdp"/>
+
+                </LinearLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
